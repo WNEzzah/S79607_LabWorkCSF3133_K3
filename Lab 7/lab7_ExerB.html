@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Fixed vertical left navigation bar -->
+    <nav class="sidenav" aria-label="Primary Navigation">
+        <div class="brand">KampusFit</div>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main content shifted right so fixed side nav never overlaps -->
+    <div class="page-wrapper">
+        <!-- Hero banner with centered semi-transparent overlay text -->
+        <header id="about" class="hero-section">
+            <img src="kampusfit-banner.jpg" alt="Students exercising together" class="hero-img">
+            <div class="hero-overlay">
+                <h1>KampusFit</h1>
+                <p>Build strength, boost stamina, and stay active together.</p>
+            </div>
+        </header>
+
+        <main>
+            <!-- About KampusFit club section -->
+            <section class="about-section">
+                <h2>About the Club</h2>
+                <p>
+                    KampusFit is a student-led fitness community open to beginners and regular gym-goers alike.
+                    We host weekly group workouts, outdoor conditioning sessions, and beginner-friendly mobility
+                    routines that fit around university timetables.
+                </p>
+            </section>
+
+            <!-- Coach profile card section -->
+            <section id="coach" class="coach-section">
+                <h2>Meet Your Coach</h2>
+                <div class="profile-card">
+                    <img src="coach.jpg" alt="Coach Yoon Jeonghan profile picture" class="profile-img">
+                    <h3 class="coach-name">Yoon Jeonghan</h3>
+                    <p class="coach-role">Head Fitness & Conditioning Coach</p>
+                    <p class="coach-bio">
+                        Certified strength and conditioning instructor with 9 years of coaching experience,
+                        specializing in functional training, core stability, and safe progression for students.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                    <button type="button" id="contact-btn" class="contact-btn">Contact</button>
+                    <p id="contact-info" class="contact-info"></p>
+                </div>
+            </section>
+
+            <!-- Membership sign-up form over background image with dynamic progress bar -->
+            <section id="join" class="join-section">
+                <h2>Join KampusFit</h2>
+                <div class="join-bg">
+                    <div class="form-card">
+                        <!-- Live form completion progress bar -->
+                        <div class="progress-wrapper">
+                            <div class="progress-header">
+                                <span>Form Completion</span>
+                                <span id="progress-percent">0%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div id="form-progress-bar" class="progress-fill"></div>
+                            </div>
+                            <p id="ready-msg" class="ready-msg"></p>
+                        </div>
+
+                        <!-- Required membership form (4 tracked fields = 25% each) -->
+                        <form id="membership-form">
+                            <div class="form-group">
+                                <label for="full-name">Full Name</label>
+                                <input type="text" id="full-name" name="fullName" placeholder="Enter your name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="01X-XXXXXXX" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="activity">Preferred Activity</label>
+                                <select id="activity" name="activity" required>
+                                    <option value="">-- Select an activity --</option>
+                                    <option value="circuit">HIIT & Circuit Training</option>
+                                    <option value="strength">Strength & Core</option>
+                                    <option value="run">Morning Jog & Conditioning</option>
+                                    <option value="mobility">Stretch & Mobility</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="submit-btn">Submit Membership</button>
+                            <p id="submit-feedback" class="submit-feedback"></p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

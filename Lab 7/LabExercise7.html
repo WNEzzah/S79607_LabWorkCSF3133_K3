@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barakah Daily Routine & Habit Tracker</title>
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="LabExercise7.css" />
+</head>
+<body>
+
+  <!-- Mobile menu toggle button -->
+  <button id="menuToggleBtn" class="menu-toggle" aria-label="Toggle navigation">
+    ☰ Menu
+  </button>
+
+  <!-- 3. Side Navigation: Vertical navigation bar linking to each section -->
+  <aside id="sideNav" class="side-nav">
+    <div class="nav-brand">
+      <span class="brand-badge">BARAKAH HUB</span>
+      <h2>Daily Routine</h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#slideshow-section" class="nav-link">Daily Pillars</a></li>
+        <li><a href="#profile-progress" class="nav-link">Profile & Habits</a></li>
+        <li><a href="#collapsible-section" class="nav-link">Reflections & FAQ</a></li>
+        <li><a href="#join-section" class="nav-link">Journal Sign In</a></li>
+      </ul>
+    </nav>
+    <div class="nav-footer">
+      <p>Peaceful Steps • Consistent Hearts</p>
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+
+    <!-- 1. Transparent Image Text: Responsive background image with readable overlay text -->
+    <section id="hero" class="hero-section">
+      <img
+        src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1400&q=80"
+        alt="Soft morning light over serene architecture and greenery"
+        class="hero-bg-img"
+      />
+      <div class="hero-overlay">
+        <span class="hero-tag">MINDFUL LIVING • BARAKAH TRACKER</span>
+        <h1>Small Deeds, Lasting Barakah</h1>
+        <p>
+          A calm daily routine and habit tracker designed to nurture consistency in
+          prayer, Quran reflection, gratitude, and gentle self-discipline.
+        </p>
+        <a href="#profile-progress" class="hero-cta">View Daily Habit Progress</a>
+      </div>
+    </section>
+
+    <!-- 4. Automatic Slideshow: Carousel automated with JavaScript -->
+    <section id="slideshow-section" class="card-section">
+      <div class="section-header">
+        <h2>Daily Pillars of Barakah</h2>
+        <p>Slides transition automatically every 4 seconds using JavaScript.</p>
+      </div>
+
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img
+            src="https://images.unsplash.com/photo-1596125160970-6f02eeba00d3?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt="Quran resting peacefully in soft natural light"
+          />
+          <div class="slide-caption">
+            <h3>Morning Quran & Dhikr</h3>
+            <p>Begin the day with a calm heart through morning Dhikr and a few verses of reflection.</p>
+          </div>
+        </div>
+
+        <div class="slide fade">
+          <img
+            src="https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=1200&q=80"
+            alt="Tranquil mosque courtyard at sunrise"
+          />
+          <div class="slide-caption">
+            <h3>On-Time Five Daily Prayers</h3>
+            <p>Anchor every part of the day around Salah to bring stillness, focus, and gratitude.</p>
+          </div>
+        </div>
+
+        <div class="slide fade">
+          <img
+            src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=80"
+            alt="Notebook and warm tea for evening reflection"
+          />
+          <div class="slide-caption">
+            <h3>Evening Muhasabah & Gratitude</h3>
+            <p>Close the night by reviewing small acts of kindness, learning, and sincere intentions.</p>
+          </div>
+        </div>
+
+        <button type="button" class="slide-btn prev" id="prevSlideBtn" aria-label="Previous slide">❮</button>
+        <button type="button" class="slide-btn next" id="nextSlideBtn" aria-label="Next slide">❯</button>
+      </div>
+
+      <div class="slide-controls-bar">
+        <div id="slideDots" class="dots-container"></div>
+        <button type="button" id="toggleAutoplayBtn" class="secondary-btn">Pause Autoplay</button>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card & 6. Progress Bar -->
+    <section id="profile-progress" class="grid-two-col">
+
+      <!-- 5. Profile Card: Image, title, description, and social icons -->
+      <article class="profile-card">
+        <div class="profile-banner"></div>
+        <img
+          src="https://images.unsplash.com/photo-1523203658085-27859efeaa41?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          alt="Calm scene supporting peaceful daily habits and mindful reflection"
+          class="profile-avatar"
+        />
+        <div class="profile-body">
+          <h3>Ayra Alisya</h3>
+          <p class="profile-role">Seeker of Knowledge • Mindful Student</p>
+          <p class="profile-desc">
+            Striving to build steady daily habits—balancing university studies,
+            consistent Salah, daily Quran reading, and quiet moments of gratitude.
+          </p>
+
+          <div class="social-links" aria-label="Community links">
+            <a href="#join-section" class="social-icon" title="Study Journal" aria-label="Study Journal">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M18 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/>
+              </svg>
+            </a>
+            <a href="#join-section" class="social-icon" title="Audio Reflections" aria-label="Audio Reflections">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M12 3a9 9 0 0 0-9 9v7a3 3 0 0 0 3 3h3v-8H5v-2a7 7 0 0 1 14 0v2h-4v8h3a3 3 0 0 0 3-3v-7a9 9 0 0 0-9-9z"/>
+              </svg>
+            </a>
+            <a href="#join-section" class="social-icon" title="Community Circle" aria-label="Community Circle">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Progress Bar: Animated habit & goal completion bars -->
+      <article class="progress-card">
+        <div class="progress-top">
+          <div>
+            <h3>Weekly Barakah Habit Tracker</h3>
+            <p>Interactive completion bars powered by JavaScript.</p>
+          </div>
+          <button type="button" id="replayProgressBtn" class="secondary-btn">Replay Progress</button>
+        </div>
+
+        <div class="progress-item" data-target="100">
+          <div class="progress-label">
+            <span>Five Daily Prayers on Time</span>
+            <span class="progress-value">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="progress-item" data-target="98">
+          <div class="progress-label">
+            <span>Daily Quran & Morning Adhkar</span>
+            <span class="progress-value">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="progress-item" data-target="90">
+          <div class="progress-label">
+            <span>Daily Sadaqah & Kindness Goal</span>
+            <span class="progress-value">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="progress-item" data-target="93">
+          <div class="progress-label">
+            <span>Evening Gratitude & Reflection</span>
+            <span class="progress-value">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- 7. Collapsible Section: Dynamic FAQ & reflection guide -->
+    <section id="collapsible-section" class="card-section">
+      <div class="section-header">
+        <h2>Daily Reflection Guide & FAQ</h2>
+        <p>Select any question below to expand or collapse helpful reminders.</p>
+      </div>
+
+      <div class="accordion-list">
+        <div class="accordion-item">
+          <button type="button" class="accordion-trigger" aria-expanded="false">
+            <span>What does "Barakah" mean in a daily routine?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>
+              Barakah refers to divine blessing and meaningful growth in your time,
+              energy, and actions—where even a short, sincere habit brings lasting peace and benefit.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-trigger" aria-expanded="false">
+            <span>How can I stay consistent without feeling overwhelmed?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>
+              Focus on small, sustainable habits—such as reading one page of the Quran
+              after Fajr or writing three things you are grateful for before sleep.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-trigger" aria-expanded="false">
+            <span>Which interactive features are built into this webpage?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>
+              This homepage includes a responsive side navigation bar, a transparent hero
+              overlay, an automated JavaScript slideshow, a profile card, animated habit
+              progress bars, collapsible reflection panels, and a sign-in form over an image.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image: Login / Sign-up form layered over a background image -->
+    <section id="join-section" class="form-image-section">
+      <img
+        src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=1400&q=80"
+        alt="Calm desk with open book and soft warm tones"
+        class="form-bg-img"
+      />
+      <div class="form-backdrop">
+        <div class="auth-card">
+          <div class="auth-tabs" role="tablist">
+            <button type="button" class="auth-tab active" data-mode="login">Sign In</button>
+            <button type="button" class="auth-tab" data-mode="signup">Create Journal</button>
+          </div>
+
+          <h2 id="authTitle">Barakah Journal Sign In</h2>
+          <p id="authSubtitle" class="auth-subtitle">
+            Sign in to continue tracking your daily habits and reflections.
+          </p>
+
+          <form id="authForm" class="auth-form" novalidate>
+            <div id="nameGroup" class="form-group hidden">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" placeholder="Enter your name" />
+            </div>
+
+            <div class="form-group">
+              <label for="emailInput">Email Address</label>
+              <input type="email" id="emailInput" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="passwordInput">Password</label>
+              <input type="password" id="passwordInput" placeholder="At least 6 characters" required />
+            </div>
+
+            <button type="submit" id="authSubmitBtn" class="primary-btn full-width">
+              Sign In
+            </button>
+
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript file -->
+  <script src="LabExercise7.js"></script>
+</body>
+</html>

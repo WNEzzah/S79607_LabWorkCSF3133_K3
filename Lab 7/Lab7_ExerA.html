@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="Lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    Error 1 (Line 9): .banner used position: static; instead of position: relative;, so .banner-text was not anchored to the banner image
+    Error 2 (Line 12): .banner-text used solid rgb(0, 0, 0) instead of a semi-transparent rgba() background
+    Error 3 (Line 39): getElementsByClassName("slides") used the wrong class name ("slides" instead of "slide")
+    Error 4 (Line 46): setTimeout(showSlides(), 3000) invoked showSlides() immediately instead of passing the function reference showSlides
+    Error 5 (Line 51): getElementById("Join") had a capital "J", while the button id is lowercase "join"
+    Error 6 (Line 54): style.width = progress missed the "%" unit (should be progress + "%")
+    Error 7 (Line 58): querySelector("collapsible") missed the leading dot for a class selector (".collapsible")
+    Error 8 (Line 61): if (panel.style.display = "block") used assignment (=) instead of comparison (===)
+    -->
+
+    <!-- Fixed left side navigation bar -->
+    <nav class="sidenav" aria-label="Page Navigation">
+        <h2>EcoKampus</h2>
+        <a href="#banner-section">Banner & Slides</a>
+        <a href="#progress-section">Registration</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <!-- Main page wrapper shifted right so side nav does not overlap content -->
+    <main class="main-content">
+        <!-- Banner and automatic slideshow section -->
+        <section id="banner-section">
+            <div class="banner">
+                <img src="banner.jpg" alt="Students cleaning the beach">
+                <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+            </div>
+
+            <div class="slideshow-box">
+                <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+                <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+                <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+            </div>
+        </section>
+
+        <!-- Volunteer registration progress bar section -->
+        <section id="progress-section">
+            <h2>Volunteer Registration Progress</h2>
+            <p id="progress-text">0%</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <div class="btn-group">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="reset">Reset</button>
+            </div>
+            <p id="status-msg"></p>
+        </section>
+
+        <!-- FAQ section with three independent collapsible items -->
+        <section id="faq-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content">
+                <p>All UMT students are welcome.</p>
+            </div>
+
+            <button type="button" class="collapsible">Do I need to bring my own tools?</button>
+            <div class="content">
+                <p>No, basic equipment will be provided.</p>
+            </div>
+
+            <button type="button" class="collapsible">Will e-certificates be given to volunteers?</button>
+            <div class="content">
+                <p>Yes, participating volunteers will receive an e-certificate.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Link external JavaScript file -->
+    <script src="Lab_ExerA.js"></script>
+</body>
+</html>
