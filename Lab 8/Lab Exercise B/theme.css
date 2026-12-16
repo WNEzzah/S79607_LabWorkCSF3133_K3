@@ -1,0 +1,137 @@
+/* 1. Theme Variables & Typography */
+:root {
+  --brand-purple: #5B21B6;
+  --brand-purple-dark: #3B0764;
+  --brand-gold: #FBBF24;
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  color: #1F2937;
+}
+
+p {
+  line-height: 1.6;
+}
+
+h1, h2, h3, .navbar-brand, .section-title {
+  font-family: "Poppins", sans-serif;
+}
+
+.section-title {
+  font-weight: 700;
+  color: #1E1B4B;
+  display: inline-block;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--brand-gold);
+}
+
+.store-tint-bg {
+  background-color: #F5F3FF;
+}
+
+/* 2. Navigation Bar & Active Link */
+.store-navbar {
+  background-color: var(--brand-purple);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.store-logo-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background-color: var(--brand-gold);
+  color: #1E1B4B;
+  font-size: 0.95rem;
+}
+
+.store-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+}
+
+.store-navbar .nav-link:hover,
+.store-navbar .nav-link.active {
+  color: var(--brand-gold);
+  border-bottom: 2px solid var(--brand-gold);
+}
+
+/* 3. Hero Header */
+.store-hero {
+  background-image: linear-gradient(125deg, #3B0764, #5B21B6 55%, #4C1D95);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-showcase {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.hero-device-art {
+  min-height: 220px;
+  width: 100%;
+  background-color: #1E1446;
+  background-image:
+    radial-gradient(circle at 86% 22%, #FBBF24 0 26px, transparent 27px),
+    linear-gradient(135deg, rgba(196, 181, 253, 0.92), rgba(109, 40, 217, 0.92));
+  background-size: cover;
+}
+
+/* 4. Product Cards & Hover Lift */
+.product-card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(91, 33, 182, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-thumb {
+  height: 170px;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-thumb-mouse {
+  background-image: linear-gradient(135deg, #A78BFA, #6D28D9);
+}
+
+.product-thumb-hub {
+  background-image: linear-gradient(135deg, #FBBF24, #9333EA);
+}
+
+.product-thumb-stand {
+  background-image: linear-gradient(135deg, #93C5FD, #1E1B4B);
+}
+
+.product-price {
+  color: var(--brand-purple);
+}
+
+/* 5. Modal & Footer */
+.store-modal-header {
+  background-color: var(--brand-purple-dark);
+}
+
+.store-footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}

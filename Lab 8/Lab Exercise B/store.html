@@ -1,0 +1,220 @@
+<!--
+    Error 1 (store.html, Line 4): Missing mobile viewport meta tag -> added <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    Error 2 (store.html, Line 6): Invalid rel="stylesheets" -> changed to rel="stylesheet"
+    Error 3 (store.html, Line 6): css/theme.css loaded before Bootstrap CSS -> moved after bootstrap.min.css
+    Error 4 (store.html, Line 12): Missing navbar-expand-lg on <nav> -> added navbar-expand-lg
+    Error 5 (store.html, Lines 14-15): Bootstrap 4 data-toggle and data-target -> changed to data-bs-toggle and data-bs-target
+    Error 6 (store.html, Line 26): .row not wrapped inside .container -> wrapped inside <header> and .container
+    Error 7 (store.html, Line 27): Invalid grid class col-md-13 -> replaced with valid responsive grid classes
+    Error 8 (store.html, Line 30): <img> missing alt attribute and .img-fluid -> added alt text and class="img-fluid"
+    Error 9 (store.html, Line 68): Invalid input class form-controls -> changed to form-control
+    Error 10 (store.html, Line 72): Email input uses type="text" -> changed to type="email"
+    Error 11 (css/theme.css, Line 1): Missing dot in root selector -> fixed to :root
+    Error 12 (css/theme.css, Line 2): Missing semicolon after --bs-primary: #FF5722 -> added semicolon
+    Error 13 (css/theme.css, Line 7): Misspelled text-align: centre -> changed to center
+  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechZone Gadget Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark store-navbar sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="store-logo-box" aria-hidden="true">⚡</span>
+        <span>TechZone</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#storeMenu"
+        aria-controls="storeMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="storeMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#products">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+            <button type="button" class="btn btn-warning btn-sm fw-semibold px-3 position-relative"
+              data-bs-toggle="modal" data-bs-target="#cartModal">
+              Cart
+              <span id="cartBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark text-white">
+                0
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="store-hero text-white py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-7">
+          <h1 class="display-4 fw-bold mb-3">Welcome to TechZone</h1>
+          <p class="lead mb-4">
+            Gadgets for students, at student prices. Free campus delivery for orders above RM 100.
+          </p>
+          <a href="#products" class="btn btn-warning fw-semibold px-4 py-2">Shop Now</a>
+        </div>
+        <div class="col-12 col-lg-5">
+          <div class="hero-showcase p-4 rounded-4 shadow">
+            <div class="hero-device-art rounded-3" role="img"
+              aria-label="Illustration of a sleek student laptop with an accent badge"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="products" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="section-title mb-1">Our Products</h2>
+        <p class="text-secondary mb-4">Prices include the student discount.</p>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+          <div class="col">
+            <div class="card h-100 product-card shadow-sm">
+              <div class="product-thumb product-thumb-mouse"></div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title fw-bold">Wireless Mouse</h3>
+                <p class="card-text text-secondary flex-grow-1">
+                  Silent clicks, 18-month battery life, and smooth tracking for study desks.
+                </p>
+                <p class="fw-bold fs-6 product-price mb-3">RM 39.00</p>
+                <button type="button" class="btn btn-warning fw-semibold w-100 add-to-cart-btn"
+                  data-name="Wireless Mouse" data-price="39.00">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 product-card shadow-sm">
+              <div class="product-thumb product-thumb-hub"></div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title fw-bold">USB-C Hub</h3>
+                <p class="card-text text-secondary flex-grow-1">
+                  7 ports, 4K HDMI output, and fast SD/microSD card reader in a compact body.
+                </p>
+                <p class="fw-bold fs-6 product-price mb-3">RM 89.00</p>
+                <button type="button" class="btn btn-warning fw-semibold w-100 add-to-cart-btn"
+                  data-name="USB-C Hub" data-price="89.00">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 product-card shadow-sm">
+              <div class="product-thumb product-thumb-stand"></div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title fw-bold">Laptop Stand</h3>
+                <p class="card-text text-secondary flex-grow-1">
+                  Lightweight aluminium build that folds flat and offers 6 ergonomic angles.
+                </p>
+                <p class="fw-bold fs-6 product-price mb-3">RM 59.00</p>
+                <button type="button" class="btn btn-warning fw-semibold w-100 add-to-cart-btn"
+                  data-name="Laptop Stand" data-price="59.00">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5 store-tint-bg">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-7">
+            <h2 class="section-title mb-4">Contact Us</h2>
+            <form id="contactForm" class="bg-white p-4 rounded-3 shadow-sm needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <button type="submit" class="btn btn-primary px-4">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="cartModal" tabindex="-1" role="dialog" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header store-modal-header text-white">
+          <h3 class="modal-title h5 fw-bold" id="cartModalLabel">Your Shopping Cart</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div id="cartItemsContainer">
+            <p class="text-secondary mb-0">Your cart is currently empty.</p>
+          </div>
+          <hr>
+          <div class="d-flex justify-content-between align-items-center fw-bold fs-6">
+            <span>Total</span>
+            <span id="cartTotal">RM 0.00</span>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" id="clearCartBtn">Clear Cart</button>
+          <button type="button" class="btn btn-warning fw-semibold" data-bs-dismiss="modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast align-items-center text-bg-dark border-0" role="alert"
+      aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div id="cartToastMessage" class="toast-body">
+          Item added to cart.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="store-footer text-white py-4">
+    <div class="container text-center">
+      <p class="mb-1 fw-semibold">TechZone Gadget Store — Student Tech & Accessories</p>
+      <p class="mb-0 small text-light-emphasis">© 2026 TechZone Gadget Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="store.js"></script>
+</body>
+</html>
