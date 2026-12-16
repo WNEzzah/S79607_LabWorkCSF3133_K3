@@ -1,0 +1,138 @@
+/* =========================================================
+   FutureTech Solutions - Custom Theme Overrides
+   Built on top of Bootswatch Journal (Bootstrap 5)
+   ========================================================= */
+
+:root {
+  --ft-navy: #14213d;
+  --ft-navy-dark: #0d1629;
+  --ft-accent: #eb6864;
+  --ft-accent-hover: #d9534f;
+  --ft-soft-bg: #f8f9fb;
+  --ft-border: #e5e8ef;
+}
+
+body {
+  background-color: #ffffff;
+  color: #2b2d42;
+  padding-top: 72px;
+}
+
+/* Navbar branding, horizontal layout & active link */
+.navbar.fixed-top {
+  background-color: #ffffff !important;
+  z-index: 1030;
+}
+
+.navbar-brand-custom,
+.navbar-brand-custom span {
+  color: #222222 !important;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.navbar-brand-custom {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.navbar .nav-link.active {
+  color: var(--ft-accent) !important;
+  font-weight: 600;
+}
+
+/* Hero banner used on Home & page headers */
+.ft-hero {
+  background: linear-gradient(135deg, var(--ft-navy) 0%, var(--ft-navy-dark) 100%);
+  color: #ffffff;
+  padding: 4.5rem 0;
+  border-bottom: 4px solid var(--ft-accent);
+}
+
+.ft-hero .lead {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.ft-page-header {
+  background-color: var(--ft-soft-bg);
+  border-bottom: 1px solid var(--ft-border);
+  padding: 2.75rem 0;
+}
+
+/* Accent buttons & badges */
+.btn-ft-primary {
+  background-color: var(--ft-accent);
+  border-color: var(--ft-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-ft-primary:hover,
+.btn-ft-primary:focus {
+  background-color: var(--ft-accent-hover);
+  border-color: var(--ft-accent-hover);
+  color: #ffffff;
+}
+
+.badge-ft {
+  background-color: rgba(235, 104, 100, 0.12);
+  color: #c94a46;
+  font-weight: 600;
+  border: 1px solid rgba(235, 104, 100, 0.25);
+}
+
+/* Cards & hover lift */
+.ft-card {
+  border: 1px solid var(--ft-border);
+  border-radius: 0.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ft-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1.25rem rgba(20, 33, 61, 0.08);
+}
+
+.ft-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.5rem;
+  background-color: rgba(20, 33, 61, 0.07);
+  color: var(--ft-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.ft-footer {
+  background-color: var(--ft-navy);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 2.5rem 0;
+  margin-top: 4rem;
+}
+
+.ft-footer a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+
+.ft-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 575.98px) {
+  .ft-hero {
+    padding: 3rem 0;
+  }
+
+  .ft-hero h1 {
+    font-size: 2rem;
+  }
+}
